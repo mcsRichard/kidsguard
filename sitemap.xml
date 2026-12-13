@@ -4,7 +4,7 @@
   <!-- Homepage -->
   <url>
     <loc>https://mcsrichard.github.io/kidsguard/</loc>
-    <lastmod>2026-04-17</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -21,6 +21,22 @@
   <url>
     <loc>https://mcsrichard.github.io/kidsguard/blog-prevent-parental-control-bypass.html</loc>
     <lastmod>2026-04-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Blog: How to Block Roblox on Chrome -->
+  <url>
+    <loc>https://mcsrichard.github.io/kidsguard/blog-how-to-block-roblox-on-chrome.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Blog: How to Block YouTube Shorts on Chrome -->
+  <url>
+    <loc>https://mcsrichard.github.io/kidsguard/blog-how-to-block-youtube-shorts.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

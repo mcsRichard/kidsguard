@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Block YouTube Shorts on Chrome (Without Blocking YouTube) | KidsGuard</title>
+    <meta name="description"
+        content="Stop the infinite Shorts scroll but keep normal YouTube videos for homework. A free, step-by-step guide to blocking YouTube Shorts in Chrome, plus daily time limits.">
+    <meta name="keywords"
+        content="how to block youtube shorts, block youtube shorts chrome, remove youtube shorts, youtube shorts parental control, limit youtube time, kidsguard">
+    <meta property="og:title" content="How to Block YouTube Shorts on Chrome (Without Blocking YouTube)">
+    <meta property="og:description" content="Keep YouTube for learning, lose the infinite Shorts scroll. Free, two minutes, no account.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://mcsrichard.github.io/kidsguard/blog-how-to-block-youtube-shorts.html">
+    <meta property="og:image" content="https://mcsrichard.github.io/kidsguard/assets/icon.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="How to Block YouTube Shorts on Chrome">
+    <meta name="twitter:description" content="Block Shorts, keep regular YouTube. Free guide for parents.">
+    <link rel="canonical" href="https://mcsrichard.github.io/kidsguard/blog-how-to-block-youtube-shorts.html">
+    <link rel="icon" href="assets/icon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Article",
+                "headline": "How to Block YouTube Shorts on Chrome (Without Blocking YouTube)",
+                "description": "A free step-by-step guide to blocking YouTube Shorts in Chrome while keeping regular videos available, with daily time limits and what a browser extension cannot cover.",
+                "datePublished": "2026-12-13",
+                "dateModified": "2026-12-13",
+                "mainEntityOfPage": "https://mcsrichard.github.io/kidsguard/blog-how-to-block-youtube-shorts.html",
+                "author": { "@type": "Organization", "name": "KidsGuard" },
+                "publisher": { "@type": "Organization", "name": "KidsGuard" }
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Can I block YouTube Shorts but still allow regular YouTube videos?",
+                        "acceptedAnswer": { "@type": "Answer", "text": "Yes. KidsGuard blocks pages under youtube.com/shorts and hides the Shorts buttons and shelves, while normal watch pages keep working." }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Does it work when Shorts open from the YouTube homepage without reloading the page?",
+                        "acceptedAnswer": { "@type": "Answer", "text": "Yes. YouTube changes pages without a full reload, so KidsGuard also watches in-page navigation and blocks the Shorts address the moment it is opened." }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Does this block Shorts in the YouTube phone app?",
+                        "acceptedAnswer": { "@type": "Answer", "text": "No. A Chrome extension only controls Chrome on a computer or Chromebook. For the phone app use YouTube's own supervised experience and Family Link or Screen Time." }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How do I limit total YouTube time as well?",
+                        "acceptedAnswer": { "@type": "Answer", "text": "Add youtube.com with a number of minutes under Daily Time Limits in KidsGuard. When the time is used up YouTube is blocked until midnight." }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+    <style>
+        .blog-content {
+            max-width: 800px;
+            margin: 120px auto 60px;
+            padding: 0 20px;
+            line-height: 1.8;
+            color: #e2e8f0;
+        }
+
+        .blog-header {
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .blog-header h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .blog-post h2 {
+            font-size: 1.8rem;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            color: #10b981;
+        }
+
+        .blog-post h3 {
+            font-size: 1.25rem;
+            margin-top: 28px;
+            margin-bottom: 10px;
+        }
+
+        .blog-post p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .blog-post ul,
+        .blog-post ol {
+            margin-bottom: 20px;
+            padding-left: 24px;
+        }
+
+        .blog-post li {
+            margin-bottom: 10px;
+        }
+
+        .highlight-box {
+            background: rgba(16, 185, 129, 0.1);
+            border-left: 4px solid #10b981;
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 0 12px 12px 0;
+        }
+
+        .toc {
+            background: rgba(15, 23, 42, 0.5);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 20px 28px;
+            margin-bottom: 30px;
+        }
+
+        .toc ol {
+            margin: 10px 0 0;
+        }
+
+        @media (max-width: 768px) {
+            .blog-header h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- =================== NAV =================== -->
+    <nav class="nav" id="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">🛡️</span>
+                <span>KidsGuard</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html#features">Features</a>
+                <a href="index.html#pricing">Pricing</a>
+                <a href="index.html#faq">FAQ</a>
+                <a href="index.html#blog" class="active">Blog</a>
+            </div>
+            <a href="https://chromewebstore.google.com/detail/kidsguard-parental-contro/gaooofmcgnnkhogbokecnledmpgdfkip"
+                target="_blank" class="btn btn-nav" id="nav-cta">
+                Add to Chrome — Free
+            </a>
+        </div>
+    </nav>
+
+    <article class="blog-content">
+        <header class="blog-header">
+            <div class="hero-badge" style="margin: 0 auto 20px;">Parental Guides</div>
+            <h1 class="gradient-text">How to Block YouTube Shorts on Chrome (Without Blocking YouTube)</h1>
+            <p style="color: var(--text-muted); margin-bottom: 30px;">Last Updated: December 2026 · 5 min read</p>
+        </header>
+
+        <section class="blog-post">
+            <p>YouTube is a great learning tool: science experiments, maths explainers, language lessons. YouTube
+                <strong>Shorts</strong> is something else — an endless, autoplaying scroll of 30-second clips designed
+                so that "one more" never ends. A child who sat down to watch a 10-minute tutorial can surface an hour
+                later.</p>
+
+            <p>Blocking all of YouTube is overkill. This guide shows how to remove just the Shorts, free, in Chrome.</p>
+
+            <div class="toc">
+                <strong>In this guide</strong>
+                <ol>
+                    <li><a href="#why">Why Shorts are different from normal videos</a></li>
+                    <li><a href="#steps">Block Shorts in 3 steps</a></li>
+                    <li><a href="#how">What actually gets blocked</a></li>
+                    <li><a href="#limit">Add a daily time limit for the rest of YouTube</a></li>
+                    <li><a href="#limits">What this can't do</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ol>
+            </div>
+
+            <h2 id="why">Why Shorts are different from normal videos</h2>
+            <p>A regular video ends, and the child has to choose whether to start another. Shorts remove that
+                choice: the next clip starts by itself, every swipe is a fresh reward, and there is no natural
+                stopping point. That's why many parents who are comfortable with YouTube still want Shorts gone.</p>
+
+            <h2 id="steps">Block Shorts in 3 steps</h2>
+            <ol>
+                <li>Install the free <a
+                        href="https://chromewebstore.google.com/detail/kidsguard-parental-contro/gaooofmcgnnkhogbokecnledmpgdfkip"
+                        target="_blank">KidsGuard Chrome extension</a>. No account needed.</li>
+                <li>Open KidsGuard's settings and go to the <strong>Settings</strong> tab.</li>
+                <li>Make sure <strong>Block YouTube Shorts</strong> is switched on. It's on by default.</li>
+            </ol>
+            <p>That's all. Normal YouTube keeps working; Shorts don't.</p>
+
+            <h2 id="how">What actually gets blocked</h2>
+            <ul>
+                <li><strong>Direct Shorts links.</strong> Anything under <code>youtube.com/shorts/</code> is replaced
+                    with a "Blocked by a parent" page — including links shared in chats.</li>
+                <li><strong>Shorts opened from inside YouTube.</strong> YouTube doesn't reload the page when you click
+                    around, which is why simple URL blockers miss it. KidsGuard also watches in-page navigation and
+                    blocks the Shorts address the moment it opens.</li>
+                <li><strong>The Shorts buttons and shelves.</strong> The Shorts entry in the sidebar and the Shorts
+                    rows on the home page and in search results are hidden, so the temptation isn't sitting there.</li>
+            </ul>
+            <div class="highlight-box">
+                <strong>Using "allow-list only" mode for a young child?</strong> Even if you allow youtube.com, Shorts
+                stay blocked. A temporary parent unlock for a tab doesn't bring Shorts back in that mode.
+            </div>
+
+            <h2 id="limit">Add a daily time limit for the rest of YouTube</h2>
+            <p>Shorts gone doesn't mean YouTube is risk-free: ordinary videos can fill an evening too. To cap it:</p>
+            <ol>
+                <li>Go to the <strong>Rules</strong> tab → <strong>Daily Time Limits</strong>.</li>
+                <li>Enter <strong>youtube.com</strong> and a number of minutes, then click <strong>Add</strong>.</li>
+            </ol>
+            <p>Time is counted only while YouTube is the tab your child is actually looking at, and a video playing
+                with sound counts even if nobody touches the keyboard. You'll get a warning at 80%, and at 100% the
+                open tab is sent to the blocked page — even if a video is mid-play. It resets at midnight.</p>
+            <p>To limit <em>when</em> YouTube is available — not during homework, not after bedtime — use the
+                <strong>Schedule</strong> tab. For ideas about gaming sites too, see our guide to
+                <a href="blog-how-to-block-roblox-on-chrome.html">blocking Roblox on Chrome</a>.</p>
+
+            <h2 id="limits">What this can't do</h2>
+            <ul>
+                <li><strong>The YouTube phone or tablet app.</strong> A Chrome extension only controls Chrome on a
+                    computer or Chromebook. For phones, use Google Family Link and YouTube's supervised experience.</li>
+                <li><strong>Other browsers and Incognito.</strong> Allow KidsGuard in Incognito (Chrome's extension
+                    details page → <strong>Allow in Incognito</strong>) and use a KidsGuard password so your child
+                    can't switch it off. More in <a href="blog-prevent-parental-control-bypass.html">how to stop kids
+                        bypassing parental controls</a>.</li>
+                <li><strong>Short-form video on other sites.</strong> TikTok and Instagram Reels are separate sites. Use
+                    the <strong>Social Media</strong> one-click category, or add them to your block list.</li>
+            </ul>
+
+            <h2 id="faq">FAQ</h2>
+            <h3>Can I block YouTube Shorts but allow other YouTube videos?</h3>
+            <p>Yes — that's exactly what the Shorts switch does.</p>
+
+            <h3>Will my child see a confusing error?</h3>
+            <p>No. They see a clear page saying the content was blocked by a parent. You can change the message in the
+                settings.</p>
+
+            <h3>Can I turn Shorts back on for a while?</h3>
+            <p>Pause protection from the extension popup (password-protected), or switch the toggle off in Settings.
+                Both need the parent password if you've set one.</p>
+
+            <h3>Does it cost anything or need an account?</h3>
+            <p>No. It's free, with no account and no tracking — see the <a href="privacy.html">privacy policy</a>.</p>
+
+            <div class="highlight-box" style="text-align: center; border: none; background: rgba(16, 185, 129, 0.2); border-radius: 24px;">
+                <h3>Keep YouTube for learning. Lose the infinite scroll.</h3>
+                <p>KidsGuard is free and takes about two minutes to set up.</p>
+                <a href="https://chromewebstore.google.com/detail/kidsguard-parental-contro/gaooofmcgnnkhogbokecnledmpgdfkip" target="_blank" class="btn btn-primary" style="margin-top: 10px;">Add to Chrome — It's Free</a>
+            </div>
+
+            <p style="color: var(--text-muted); font-size: 0.95rem;">Related: <a href="blog-how-to-block-roblox-on-chrome.html">How to block Roblox on Chrome</a> ·
+                <a href="blog-how-to-block-bloxd-io.html">How to block Bloxd.io</a></p>
+        </section>
+    </article>
+
+    <!-- =================== FOOTER =================== -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="logo-icon">🛡️</span>
+                <span><strong>KidsGuard</strong> © 2026</span>
+            </div>
+            <div class="footer-links">
+                <a href="mailto:yxiaonan@hotmail.com?subject=KidsGuard%20Feedback">Contact &amp; Feedback</a>
+                <a href="index.html#faq">FAQ</a>
+                <a href="privacy.html">Privacy</a>
+                <a href="https://chromewebstore.google.com/detail/kidsguard-parental-contro/gaooofmcgnnkhogbokecnledmpgdfkip"
+                    target="_blank">Chrome Web Store</a>
+            </div>
+            <p class="footer-note">Built with ❤️ for families. KidsGuard is not affiliated with Google or YouTube.</p>
+        </div>
+    </footer>
+
+    <script>
+        const nav = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            nav.classList.toggle('nav-scrolled', window.scrollY > 20);
+        });
+    </script>
+</body>
+
+</html>
